@@ -1,3 +1,18 @@
+"""
+SCENARIO
+You are developing a restaurant menu system. A teammate suggests storing the menu
+as a list of tuples like [('Paneer Burger', 180, 'Snacks'), ('Masala Dosa', 90, 'Breakfast')],
+while you prefer a dictionary where each dish name is the key.
+
+Question: Compare these two data structures for looking up a dish price by name. Which gives
+faster and more readable access, and why? Describe one limitation of the list-of-tuples
+approach that the dictionary design solves.
+
+
+"""
+
+
+
 # Using tuples
 menu = [
     ('Paneer Burger', 180, 'Snacks'),
